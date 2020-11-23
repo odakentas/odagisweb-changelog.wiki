@@ -1,6 +1,7 @@
 Bu projedeki tüm önemli değişiklikler burada belgelenecektir.
 
-## [4.5.37]   23.11.2020
+## [4.5.37](#4.5.37) 
+23.11.2020
 
 ### Eklenen
 
